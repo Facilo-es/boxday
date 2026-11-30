@@ -1,5 +1,7 @@
 # BoxDay – CSA Farm Shares for WooCommerce
 
+**More info:** https://facilo.es/proyectos/boxday/
+
 **What it is:** a free WordPress plugin that sells your CSA farm shares and runs the weekly boxes, on your own WooCommerce shop.\
 **Who it's for:** small farms that sell a season of weekly or every-other-week boxes (farm shares, veggie boxes).\
 **How you use it:** 1. Install it next to WooCommerce. 2. Follow the setup steps to add your season, shares, pickup sites and payment plan. 3. Share your sign-up page, then plan each week's box and print the harvest list and pickup sheets.
